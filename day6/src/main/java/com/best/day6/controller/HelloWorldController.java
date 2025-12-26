@@ -43,6 +43,7 @@ public class HelloWorldController {
         map.put("fpv1","O3");
         map.put("fpv2","O4");
         map.put("fpv3","模拟");
+        //666
         return map.get(key);
     }
 
@@ -102,5 +103,7 @@ public class HelloWorldController {
 //            {"name":"无限进步","date":"2025-10-18","size":"300M","type":"MOV"},
 //            {"name":"激情四射","date":"2022-10-30","size":"124M","type":"JPG"}
 //    ]
+
+
 
 }
